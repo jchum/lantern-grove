@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- The placeholder icon: a lit stone lantern at night. Everything that
+       matters sits inside the middle 80%, so it also works as a maskable icon. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3452"/>
+      <stop offset="1" stop-color="#1b2233"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.9"/>
+      <stop offset="0.4" stop-color="#ffb45e" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#ffb45e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="256" cy="222" r="190" fill="url(#glow)"/>
+  <ellipse cx="256" cy="486" rx="320" ry="96" fill="#4f7a45"/>
+  <path d="M146 178 L256 112 L366 178 Q256 166 146 178 Z" fill="#7e817c"/>
+  <rect x="244" y="96" width="24" height="22" rx="8" fill="#7e817c"/>
+  <rect x="194" y="176" width="124" height="104" rx="12" fill="#a4a69f"/>
+  <rect x="220" y="196" width="72" height="64" rx="8" fill="#fff1bd"/>
+  <rect x="178" y="278" width="156" height="24" rx="8" fill="#7e817c"/>
+  <rect x="228" y="302" width="56" height="104" fill="#a4a69f"/>
+  <rect x="194" y="400" width="124" height="26" rx="8" fill="#7e817c"/>
+</svg>
